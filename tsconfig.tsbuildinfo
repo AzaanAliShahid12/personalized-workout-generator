@@ -1,1 +1,1 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./vite.config.ts"],"version":"5.9.3"}
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/charts.tsx","./src/components/plan.tsx","./src/components/ui.tsx","./src/data/exercises.ts","./src/data/members.ts","./src/lib/engine.ts","./src/views/Dashboard.tsx","./src/views/ExerciseLibrary.tsx","./src/views/Members.tsx","./src/views/PlanBuilder.tsx","./src/views/SavedPlans.tsx","./vite.config.ts"],"version":"5.9.3"}
